@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/logo.svg" alt="Triscreen" width="420"></p>
+<p align="center"><img src="./assets/logo.png" alt="Triscreen" width="420"></p>
 
 <p align="center"><b>Mobile, web and desktop software, designed and built by one small studio.</b></p>
 
